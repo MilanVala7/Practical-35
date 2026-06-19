@@ -1,0 +1,7 @@
+2026-06-19 05:01:16 [Warning] LuckyPennySoftware.AutoMapper.License: You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-06-19 05:01:41 [Warning] LuckyPennySoftware.AutoMapper.License: You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-06-19 05:02:15 [Warning] LuckyPennySoftware.AutoMapper.License: You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-06-19 05:02:15 [Information] Practical_35.Application.Services.StudentService: Student added: Alice Test (alice@test.com)
+2026-06-19 06:08:09 [Information] Practical_35.Application.Services.StudentService: Student added: abc (abc@gmail.com)
+2026-06-19 06:08:25 [Information] Practical_35.Application.Services.StudentService: Grade updated for student ID 1 to C.
+2026-06-19 06:08:36 [Information] Practical_35.Application.Services.StudentService: Student with ID 1 deleted.

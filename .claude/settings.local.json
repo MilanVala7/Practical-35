@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"c:\\\\Users\\\\milan.vala\\\\Practical-35\\\\.claude\\\\skills\\\\dotnet-architecture-review\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\milan.vala\\\\Practical-35\\\\.claude\\\\skills\\\\xunit-test-generator\")",
+      "Bash(dir \"c:\\\\Users\\\\milan.vala\\\\Practical-35\" -Recurse)",
+      "Bash(dotnet new *)",
+      "Bash(dotnet sln *)",
+      "Bash(dotnet add *)",
+      "Bash(del src\\\\Domain\\\\Class1.cs)",
+      "Bash(del src\\\\Application\\\\Class1.cs)",
+      "Bash(del src\\\\Infrastructure\\\\Class1.cs)",
+      "Bash(del tests\\\\Application.Tests\\\\UnitTest1.cs)",
+      "Bash(dotnet build *)",
+      "Bash(dotnet test *)",
+      "Bash(dotnet run *)"
+    ]
+  }
+}

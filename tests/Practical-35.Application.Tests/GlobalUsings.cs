@@ -1,0 +1,12 @@
+global using AutoMapper;
+global using FluentAssertions;
+global using FluentValidation;
+global using Microsoft.Extensions.Logging;
+global using Moq;
+global using Practical_35.Application.DTOs;
+global using Practical_35.Application.Interfaces;
+global using Practical_35.Application.Services;
+global using Practical_35.Domain.Entities;
+global using Practical_35.Domain.Enums;
+global using Practical_35.Domain.Interfaces;
+global using Xunit;

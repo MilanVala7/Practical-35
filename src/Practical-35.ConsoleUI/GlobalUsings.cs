@@ -1,0 +1,14 @@
+global using FluentValidation;
+global using Microsoft.Extensions.DependencyInjection;
+global using Microsoft.Extensions.Hosting;
+global using Microsoft.Extensions.Logging;
+global using Practical_35.Application.DTOs;
+global using Practical_35.Application.Interfaces;
+global using Practical_35.Application.Mappings;
+global using Practical_35.Application.Services;
+global using Practical_35.Application.Validators;
+global using Practical_35.Domain.Enums;
+global using Practical_35.ConsoleUI.Menus;
+global using Practical_35.Domain.Interfaces;
+global using Practical_35.Infrastructure.Logging;
+global using Practical_35.Infrastructure.Repositories;

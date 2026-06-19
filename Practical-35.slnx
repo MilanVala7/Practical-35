@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Practical-35.Application/Practical-35.Application.csproj" />
+    <Project Path="src/Practical-35.ConsoleUI/Practical-35.ConsoleUI.csproj" />
+    <Project Path="src/Practical-35.Domain/Practical-35.Domain.csproj" />
+    <Project Path="src/Practical-35.Infrastructure/Practical-35.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Practical-35.Application.Tests/Practical-35.Application.Tests.csproj" />
+  </Folder>
+</Solution>
